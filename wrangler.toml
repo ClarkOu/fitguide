@@ -1,0 +1,30 @@
+name = "fitguide-tracker"
+main = "workers/track.js"
+compatibility_date = "2024-01-01"
+
+# ── Routes ────────────────────────────────────────────────────────────────────
+# Attach the Worker to your Cloudflare Pages domain so /api/track is handled
+# by the Worker while everything else is served by Pages.
+#
+# Replace "fitguide.pages.dev" with your actual Pages domain or custom domain.
+routes = [
+  { pattern = "fitguide.pages.dev/api/track", zone_name = "fitguide.pages.dev" }
+]
+
+# ── Analytics Engine binding ──────────────────────────────────────────────────
+[[analytics_engine_datasets]]
+binding = "ANALYTICS"
+dataset = "fitguide_events"
+
+# ── Pages project (for `wrangler pages deploy`) ───────────────────────────────
+# Uncomment and fill in once you've created the Pages project:
+# [env.production]
+# pages_project_name = "fitguide"
+
+# ── R2 bucket (video storage) ─────────────────────────────────────────────────
+# Not used by the Worker directly; videos are accessed via Cloudflare Stream CDN URLs.
+# Keeping binding here for reference / future server-side use.
+#
+# [[r2_buckets]]
+# binding = "VIDEOS"
+# bucket_name = "fitguide-videos"

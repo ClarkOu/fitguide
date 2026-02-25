@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Video files (served from Cloudflare R2 in production)
+# Keep folder structure via .gitkeep files
+public/videos/**/*.mp4
+public/videos/**/*.mov
+public/videos/**/*.webm
+
+# Seedance generation intermediate output
+scripts/video-results.json
+
+# Environment / secrets
+.env
+.env.local

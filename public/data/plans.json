@@ -1,0 +1,198 @@
+[
+  {
+    "id": "plan-3day-full",
+    "name": "全身训练 · 3天/周",
+    "tagline": "如果你刚开始健身，选这个",
+    "description": "每次训练覆盖全身主要肌群，动作简单、器械要求低。每周三次，留足恢复时间，适合建立基础动作模式。",
+    "level": "beginner",
+    "frequency": 3,
+    "training_days": [1, 3, 5],
+    "duration_minutes": 45,
+    "total_weeks": 8,
+    "equipment": ["dumbbell", "bench", "pull-up-bar"],
+    "schedule": [
+      {
+        "day_index": 1,
+        "name": "全身 A",
+        "exercises": [
+          { "exercise_id": "squat-bodyweight",  "sets": 3, "reps": "15",       "rest_seconds": 60  },
+          { "exercise_id": "push-h-pushup",     "sets": 3, "reps": "10",       "rest_seconds": 60  },
+          { "exercise_id": "pull-h-row-db",     "sets": 3, "reps": "10/侧",    "rest_seconds": 60  },
+          { "exercise_id": "hinge-hip-thrust",  "sets": 3, "reps": "12",       "rest_seconds": 60  },
+          { "exercise_id": "core-plank",        "sets": 3, "reps": "30秒",     "rest_seconds": 45  }
+        ]
+      },
+      {
+        "day_index": 2,
+        "name": "全身 B",
+        "exercises": [
+          { "exercise_id": "squat-goblet",       "sets": 3, "reps": "12",    "rest_seconds": 90  },
+          { "exercise_id": "push-h-bench-db",    "sets": 3, "reps": "10",    "rest_seconds": 90  },
+          { "exercise_id": "pull-v-lat-pulldown","sets": 3, "reps": "12",    "rest_seconds": 90  },
+          { "exercise_id": "hinge-rdl-db",       "sets": 3, "reps": "10",    "rest_seconds": 90  },
+          { "exercise_id": "core-deadbug",       "sets": 3, "reps": "8/侧",  "rest_seconds": 45  }
+        ]
+      },
+      {
+        "day_index": 3,
+        "name": "全身 C",
+        "exercises": [
+          { "exercise_id": "squat-bulgarian",    "sets": 3, "reps": "10/侧",  "rest_seconds": 90  },
+          { "exercise_id": "push-v-ohp-db",      "sets": 3, "reps": "10",     "rest_seconds": 90  },
+          { "exercise_id": "pull-h-row-cable",   "sets": 3, "reps": "12",     "rest_seconds": 90  },
+          { "exercise_id": "hinge-hip-thrust",   "sets": 3, "reps": "15",     "rest_seconds": 60  },
+          { "exercise_id": "core-hanging-knee",  "sets": 3, "reps": "10",     "rest_seconds": 45  }
+        ]
+      }
+    ]
+  },
+
+  {
+    "id": "plan-4day-ul",
+    "name": "上下肢分化 · 4天/周",
+    "tagline": "如果你已经练了半年以上，想要更系统地进阶，选这个",
+    "description": "上身和下身交替训练，每个肌群每周训练两次，容量和频率都更高。适合有一定基础、想进一步增肌的人。",
+    "level": "intermediate",
+    "frequency": 4,
+    "training_days": [1, 2, 4, 5],
+    "duration_minutes": 60,
+    "total_weeks": 8,
+    "equipment": ["barbell", "dumbbell", "bench", "squat-rack", "cable-machine", "pull-up-bar"],
+    "schedule": [
+      {
+        "day_index": 1,
+        "name": "上肢 A（推拉均衡）",
+        "exercises": [
+          { "exercise_id": "push-h-bench-barbell", "sets": 4, "reps": "8",    "rest_seconds": 120 },
+          { "exercise_id": "pull-h-row-barbell",   "sets": 4, "reps": "8",    "rest_seconds": 120 },
+          { "exercise_id": "push-v-ohp-db",        "sets": 3, "reps": "10",   "rest_seconds": 90  },
+          { "exercise_id": "pull-v-lat-pulldown",  "sets": 3, "reps": "12",   "rest_seconds": 90  },
+          { "exercise_id": "push-h-cable-fly",     "sets": 3, "reps": "15",   "rest_seconds": 60  },
+          { "exercise_id": "core-plank",           "sets": 3, "reps": "45秒", "rest_seconds": 45  }
+        ]
+      },
+      {
+        "day_index": 2,
+        "name": "下肢 A（蹲为主）",
+        "exercises": [
+          { "exercise_id": "squat-barbell-back", "sets": 4, "reps": "6",    "rest_seconds": 180 },
+          { "exercise_id": "squat-bulgarian",    "sets": 3, "reps": "10/侧","rest_seconds": 90  },
+          { "exercise_id": "hinge-rdl-db",       "sets": 3, "reps": "12",   "rest_seconds": 90  },
+          { "exercise_id": "hinge-hip-thrust",   "sets": 3, "reps": "12",   "rest_seconds": 90  },
+          { "exercise_id": "core-deadbug",       "sets": 3, "reps": "8/侧", "rest_seconds": 45  }
+        ]
+      },
+      {
+        "day_index": 3,
+        "name": "上肢 B（孤立为主）",
+        "exercises": [
+          { "exercise_id": "push-h-bench-db",    "sets": 4, "reps": "10",   "rest_seconds": 90  },
+          { "exercise_id": "pull-h-row-db",      "sets": 4, "reps": "10/侧","rest_seconds": 90  },
+          { "exercise_id": "push-v-lateral-raise","sets": 3, "reps": "15",  "rest_seconds": 60  },
+          { "exercise_id": "pull-v-chinup",      "sets": 3, "reps": "最大", "rest_seconds": 120 },
+          { "exercise_id": "pull-h-facepull",    "sets": 3, "reps": "15",   "rest_seconds": 60  },
+          { "exercise_id": "core-pallof-press",  "sets": 3, "reps": "10/侧","rest_seconds": 45  }
+        ]
+      },
+      {
+        "day_index": 4,
+        "name": "下肢 B（拉为主）",
+        "exercises": [
+          { "exercise_id": "hinge-deadlift",     "sets": 4, "reps": "5",    "rest_seconds": 180 },
+          { "exercise_id": "squat-goblet",       "sets": 3, "reps": "12",   "rest_seconds": 90  },
+          { "exercise_id": "hinge-hip-thrust",   "sets": 3, "reps": "15",   "rest_seconds": 90  },
+          { "exercise_id": "squat-bulgarian",    "sets": 3, "reps": "8/侧", "rest_seconds": 90  },
+          { "exercise_id": "core-hanging-knee",  "sets": 3, "reps": "12",   "rest_seconds": 60  }
+        ]
+      }
+    ]
+  },
+
+  {
+    "id": "plan-3day-ppl",
+    "name": "推拉腿 · 3天/周",
+    "tagline": "如果你有完整的健身房器械、想专注力量增肌，选这个",
+    "description": "经典推拉腿分化，每次专注一个运动模式，训练容量高，适合中级以上训练者。需要杠铃、哑铃、绳索全套器械。",
+    "level": "intermediate",
+    "frequency": 3,
+    "training_days": [1, 3, 5],
+    "duration_minutes": 75,
+    "total_weeks": 8,
+    "equipment": ["barbell", "dumbbell", "bench", "squat-rack", "cable-machine", "pull-up-bar"],
+    "schedule": [
+      {
+        "day_index": 1,
+        "name": "推（胸·肩·三头）",
+        "exercises": [
+          { "exercise_id": "push-h-bench-barbell",  "sets": 4, "reps": "8",  "rest_seconds": 120 },
+          { "exercise_id": "push-v-ohp-barbell",    "sets": 4, "reps": "6",  "rest_seconds": 120 },
+          { "exercise_id": "push-h-bench-db",       "sets": 3, "reps": "12", "rest_seconds": 90  },
+          { "exercise_id": "push-h-cable-fly",      "sets": 3, "reps": "15", "rest_seconds": 60  },
+          { "exercise_id": "push-v-ohp-db",         "sets": 3, "reps": "12", "rest_seconds": 90  },
+          { "exercise_id": "push-v-lateral-raise",  "sets": 3, "reps": "15", "rest_seconds": 60  }
+        ]
+      },
+      {
+        "day_index": 2,
+        "name": "拉（背·二头·后三角）",
+        "exercises": [
+          { "exercise_id": "pull-v-pullup",         "sets": 4, "reps": "最大",  "rest_seconds": 120 },
+          { "exercise_id": "pull-h-row-barbell",    "sets": 4, "reps": "8",     "rest_seconds": 120 },
+          { "exercise_id": "pull-v-lat-pulldown",   "sets": 3, "reps": "12",    "rest_seconds": 90  },
+          { "exercise_id": "pull-h-row-db",         "sets": 3, "reps": "10/侧", "rest_seconds": 90  },
+          { "exercise_id": "pull-v-straight-arm",   "sets": 3, "reps": "15",    "rest_seconds": 60  },
+          { "exercise_id": "pull-h-facepull",       "sets": 3, "reps": "15",    "rest_seconds": 60  }
+        ]
+      },
+      {
+        "day_index": 3,
+        "name": "腿（股四·腘绳·臀）",
+        "exercises": [
+          { "exercise_id": "squat-barbell-back",   "sets": 4, "reps": "6",    "rest_seconds": 180 },
+          { "exercise_id": "hinge-deadlift",       "sets": 4, "reps": "5",    "rest_seconds": 180 },
+          { "exercise_id": "squat-bulgarian",      "sets": 3, "reps": "10/侧","rest_seconds": 90  },
+          { "exercise_id": "hinge-rdl-db",         "sets": 3, "reps": "12",   "rest_seconds": 90  },
+          { "exercise_id": "hinge-hip-thrust",     "sets": 3, "reps": "12",   "rest_seconds": 90  },
+          { "exercise_id": "core-ab-wheel",        "sets": 3, "reps": "8",    "rest_seconds": 60  }
+        ]
+      }
+    ]
+  },
+
+  {
+    "id": "plan-2day-minimal",
+    "name": "极简训练 · 2天/周",
+    "tagline": "如果你工作很忙，只有周末时间，选这个",
+    "description": "每周两次全身训练，动作精简高效，只需哑铃和凳子，健身房或家里都能做。保持基础体能和肌肉量。",
+    "level": "beginner",
+    "frequency": 2,
+    "training_days": [6, 0],
+    "duration_minutes": 40,
+    "total_weeks": 8,
+    "equipment": ["dumbbell", "bench"],
+    "schedule": [
+      {
+        "day_index": 1,
+        "name": "全身 A",
+        "exercises": [
+          { "exercise_id": "squat-goblet",     "sets": 3, "reps": "12",    "rest_seconds": 90 },
+          { "exercise_id": "push-h-bench-db",  "sets": 3, "reps": "10",    "rest_seconds": 90 },
+          { "exercise_id": "pull-h-row-db",    "sets": 3, "reps": "10/侧", "rest_seconds": 90 },
+          { "exercise_id": "hinge-rdl-db",     "sets": 3, "reps": "12",    "rest_seconds": 90 },
+          { "exercise_id": "core-plank",       "sets": 3, "reps": "45秒",  "rest_seconds": 45 }
+        ]
+      },
+      {
+        "day_index": 2,
+        "name": "全身 B",
+        "exercises": [
+          { "exercise_id": "hinge-hip-thrust", "sets": 3, "reps": "15",    "rest_seconds": 90 },
+          { "exercise_id": "push-v-ohp-db",    "sets": 3, "reps": "12",    "rest_seconds": 90 },
+          { "exercise_id": "squat-bulgarian",  "sets": 3, "reps": "10/侧", "rest_seconds": 90 },
+          { "exercise_id": "push-h-pushup",    "sets": 3, "reps": "最大",  "rest_seconds": 60 },
+          { "exercise_id": "core-deadbug",     "sets": 3, "reps": "10/侧", "rest_seconds": 45 }
+        ]
+      }
+    ]
+  }
+]

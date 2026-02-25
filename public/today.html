@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>今日训练 · FitGuide</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<div class="app-layout">
+
+  <!-- Top Nav -->
+  <nav class="app-nav">
+    <div class="container">
+      <a class="nav-logo" href="/index.html">Fit<span>Guide</span></a>
+      <div class="nav-actions" id="navActions"></div>
+    </div>
+  </nav>
+
+  <!-- Main -->
+  <main class="main-content">
+    <div class="container page-section">
+
+      <!-- Loading skeleton -->
+      <div id="skeletonView">
+        <div class="skeleton" style="height:80px;border-radius:var(--radius-lg);margin-bottom:var(--space-3)"></div>
+        <div class="skeleton" style="height:72px;border-radius:var(--radius-md);margin-bottom:var(--space-2)"></div>
+        <div class="skeleton" style="height:72px;border-radius:var(--radius-md);margin-bottom:var(--space-2)"></div>
+        <div class="skeleton" style="height:72px;border-radius:var(--radius-md)"></div>
+      </div>
+
+      <!-- No plan state -->
+      <div class="empty-state hidden" id="noPlanView">
+        <svg class="empty-state-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round"
+                d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
+        </svg>
+        <p class="empty-state-title">还没有训练计划</p>
+        <p class="empty-state-desc">先选一个适合你的训练计划，然后每天来这里打卡</p>
+        <a href="/plans.html" class="btn btn-primary">去选计划</a>
+      </div>
+
+      <!-- Already checked in today -->
+      <div class="hidden" id="doneView">
+        <div style="text-align:center;padding:var(--space-16) 0">
+          <div style="font-size:56px;margin-bottom:var(--space-4)">🎉</div>
+          <h2 style="font-size:var(--text-2xl);font-weight:var(--weight-bold);margin-bottom:var(--space-3)">
+            今天已打卡完成！
+          </h2>
+          <p style="color:var(--color-text-secondary);margin-bottom:var(--space-8)" id="doneSubtitle"></p>
+          <div style="display:flex;flex-direction:column;gap:var(--space-3)">
+            <a href="/history.html" class="btn btn-secondary">查看打卡记录</a>
+            <a href="/index.html"   class="btn btn-ghost">逛逛动作库</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Workout view -->
+      <div class="hidden" id="workoutView">
+
+        <!-- Header: plan name + progress -->
+        <div class="workout-progress mb-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-muted text-sm" id="workoutPlanLabel"></p>
+              <p class="font-bold" style="font-size:var(--text-lg)" id="workoutDayLabel"></p>
+            </div>
+            <span class="tag tag-accent" id="workoutProgressTag"></span>
+          </div>
+          <div class="progress-bar-track" style="margin-top:var(--space-3)">
+            <div class="progress-bar-fill" id="progressBarFill" style="width:0%"></div>
+          </div>
+          <p class="text-muted text-sm" style="margin-top:var(--space-2)" id="progressLabel"></p>
+        </div>
+
+        <!-- Exercise checklist -->
+        <div id="exerciseList"></div>
+
+      </div>
+
+    </div><!-- /container -->
+  </main>
+
+  <!-- Bottom Tab Bar -->
+  <nav class="tab-bar">
+    <a class="tab-item" href="/index.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+        <polyline points="9 22 9 12 15 12 15 22"/>
+      </svg>
+      <span>动作库</span>
+    </a>
+    <a class="tab-item" href="/plans.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/>
+        <line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+      </svg>
+      <span>训练计划</span>
+    </a>
+    <a class="tab-item active" href="/today.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+      </svg>
+      <span>今日训练</span>
+    </a>
+    <a class="tab-item" href="/history.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+      </svg>
+      <span>打卡记录</span>
+    </a>
+  </nav>
+
+</div>
+
+<!-- Rest timer (fixed floating bar) -->
+<div class="rest-timer" id="restTimer">
+  <div>
+    <p class="rest-timer-count" id="restTimerCount">01:30</p>
+    <p class="rest-timer-label">休息倒计时</p>
+  </div>
+  <div style="display:flex;gap:var(--space-2)">
+    <button class="btn btn-ghost btn-sm" onclick="skipRest()">跳过</button>
+    <button class="btn btn-secondary btn-sm" onclick="addRestTime(30)">+30s</button>
+  </div>
+</div>
+
+<!-- Finish workout button (fixed, appears when all done) -->
+<button class="btn btn-primary btn-full finish-workout-btn hidden" id="finishBtn"
+        onclick="finishWorkout()">
+  完成训练 · 打卡！
+</button>
+
+<div class="toast-container" id="toastContainer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="/js/auth.js"></script>
+<script src="/js/data.js"></script>
+<script src="/js/today.js"></script>
+
+</body>
+</html>

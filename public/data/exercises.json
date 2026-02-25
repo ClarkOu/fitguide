@@ -1,0 +1,1747 @@
+[
+  {
+    "id": "squat-bodyweight",
+    "name": {
+      "zh": "自重深蹲",
+      "en": "Bodyweight Squat"
+    },
+    "movement_pattern": "squat",
+    "muscles": {
+      "primary": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "secondary": [
+        "腘绳肌",
+        "小腿三头肌"
+      ],
+      "stabilizer": [
+        "竖脊肌",
+        "腹横肌"
+      ]
+    },
+    "equipment": [],
+    "difficulty": 1,
+    "key_points": [
+      "双脚与肩同宽，脚尖微微外展约30度",
+      "下蹲时膝盖沿脚尖方向推出，不内扣",
+      "保持胸椎直立，核心收紧",
+      "尽量下蹲至髋低于膝（全蹲），初学者可至大腿平行地面",
+      "起立时用脚跟发力，想象踩穿地板"
+    ],
+    "common_mistakes": [
+      "膝盖内扣",
+      "脚跟离地",
+      "上身过度前倾",
+      "下蹲深度不够"
+    ],
+    "breathing": "下蹲时吸气，起立时呼气",
+    "sets_reps": {
+      "strength": "3组 × 5次（含额外负重）",
+      "hypertrophy": "3组 × 15-20次",
+      "endurance": "3组 × 25-30次"
+    },
+    "related": [
+      "squat-goblet",
+      "squat-barbell-back",
+      "hinge-hip-thrust"
+    ],
+    "videos": {
+      "side": "/videos/squat-bodyweight/squat-bodyweight-side.mp4",
+      "front": "/videos/squat-bodyweight/squat-bodyweight-front.mp4"
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a bodyweight squat. Start: standing upright, feet shoulder-width apart, arms raised forward at chest height for balance. Descent: controlled, knees track over toes, hips lower until thighs are below parallel to the floor. Ascent: drives through heels back to standing. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs a bodyweight squat facing camera. Start: standing upright, feet shoulder-width apart, toes turned slightly out, arms extended forward at chest height. Descent: knees track outward over toes, hips lower until thighs are below parallel to floor. Ascent: drives back to standing. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "squat-goblet",
+    "name": {
+      "zh": "酒杯式深蹲",
+      "en": "Goblet Squat"
+    },
+    "movement_pattern": "squat",
+    "muscles": {
+      "primary": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "secondary": [
+        "腘绳肌",
+        "内收肌"
+      ],
+      "stabilizer": [
+        "竖脊肌",
+        "腹横肌",
+        "前核心"
+      ]
+    },
+    "equipment": [
+      "dumbbell"
+    ],
+    "difficulty": 2,
+    "key_points": [
+      "双手握住哑铃一端，贴近胸口，手肘朝下",
+      "脚尖外展约45度，站距略宽于肩",
+      "下蹲时用手肘推开膝盖内侧，帮助髋外展",
+      "保持躯干直立，前置重量有助于对抗前倾",
+      "下蹲至全蹲深度，停顿1秒后起立"
+    ],
+    "common_mistakes": [
+      "哑铃远离身体导致重心前移",
+      "膝盖内扣不用手肘推开",
+      "深度不足",
+      "起立时膝盖锁死"
+    ],
+    "breathing": "下蹲时吸气，起立时呼气",
+    "sets_reps": {
+      "strength": "4组 × 6-8次",
+      "hypertrophy": "3组 × 10-15次",
+      "endurance": "3组 × 20次"
+    },
+    "related": [
+      "squat-bodyweight",
+      "squat-barbell-back",
+      "squat-bulgarian"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a goblet squat holding a dumbbell vertically at chest height with both hands, elbows pointing down. Feet slightly wider than shoulder-width, toes turned out 45 degrees. Descent: upright torso, elbows push knees outward, hips drop below parallel. Ascent: drives through heels back to standing. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs a goblet squat facing camera, holding a single dumbbell vertically at chest with both hands. Feet slightly wider than shoulder-width, toes turned out. Descent: knees track outward over toes, deep squat depth. Ascent: returns to standing. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "squat-barbell-back",
+    "name": {
+      "zh": "杠铃背蹲",
+      "en": "Barbell Back Squat"
+    },
+    "movement_pattern": "squat",
+    "muscles": {
+      "primary": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "secondary": [
+        "腘绳肌",
+        "小腿三头肌"
+      ],
+      "stabilizer": [
+        "竖脊肌",
+        "腹横肌"
+      ]
+    },
+    "equipment": [
+      "barbell",
+      "squat-rack"
+    ],
+    "difficulty": 3,
+    "key_points": [
+      "双脚与肩同宽或略宽，脚尖微微外展",
+      "下蹲时膝盖沿脚尖方向推出，不内扣",
+      "全程保持胸椎直立，避免过度前倾",
+      "髋低于膝为全蹲，以目标决定深度",
+      "起立时想象用脚跟踩穿地板"
+    ],
+    "common_mistakes": [
+      "膝盖内扣（valgus collapse）",
+      "脚跟离地",
+      "过度前倾导致腰椎代偿",
+      "下蹲时重心前移"
+    ],
+    "breathing": "下蹲前深吸气使用 Valsalva 呼吸法稳定腹压，起立至顶端后呼气",
+    "sets_reps": {
+      "strength": "4-5组 × 3-5次",
+      "hypertrophy": "3-4组 × 8-12次",
+      "endurance": "3组 × 15-20次"
+    },
+    "related": [
+      "squat-front",
+      "squat-bulgarian",
+      "hinge-deadlift"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a barbell back squat with barbell resting on upper trapezius. Feet shoulder-width apart, toes slightly out. Descent: controlled, chest tall, knees track toes, hips descend below parallel. Ascent: drives through heels back to upright. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs a barbell back squat facing camera, barbell on upper back. Feet shoulder-width apart, toes turned slightly out. Descent: knees push outward over toes, deep squat. Ascent: returns to standing. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "squat-bulgarian",
+    "name": {
+      "zh": "保加利亚分腿蹲",
+      "en": "Bulgarian Split Squat"
+    },
+    "movement_pattern": "squat",
+    "muscles": {
+      "primary": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "secondary": [
+        "腘绳肌",
+        "内收肌"
+      ],
+      "stabilizer": [
+        "臀中肌",
+        "核心"
+      ]
+    },
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "difficulty": 3,
+    "key_points": [
+      "后脚背放置于凳子上，前脚距凳子约一大步",
+      "前脚膝盖追脚尖方向下蹲，不内扣",
+      "躯干保持直立或微微前倾，不要塌腰",
+      "后膝下降至距地面约2-3cm停止",
+      "起立时主要用前脚发力，感受股四头肌和臀部收缩"
+    ],
+    "common_mistakes": [
+      "前脚距离太近导致膝盖超过脚尖过多",
+      "躯干过度前倾",
+      "后膝触地造成代偿",
+      "两侧用力不均"
+    ],
+    "breathing": "下蹲时吸气，起立时呼气",
+    "sets_reps": {
+      "strength": "4组 × 5-6次/侧",
+      "hypertrophy": "3组 × 10-12次/侧",
+      "endurance": "3组 × 15次/侧"
+    },
+    "related": [
+      "squat-barbell-back",
+      "hinge-rdl-db",
+      "hinge-hip-thrust"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a Bulgarian split squat. Rear foot elevated on a bench behind them, front foot placed one large step forward. Holding dumbbells at sides. Descent: front knee tracks over toes, rear knee lowers toward floor, torso upright. Ascent: drives through front heel back to start. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, front view slightly angled. An athletic person performs a Bulgarian split squat facing camera, rear foot on bench, front leg forward. Holding dumbbells. Descent: controlled lowering, front knee stable over toes. Ascent: returns to top. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "squat-front",
+    "name": {
+      "zh": "前蹲",
+      "en": "Barbell Front Squat"
+    },
+    "movement_pattern": "squat",
+    "muscles": {
+      "primary": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "secondary": [
+        "腘绳肌",
+        "上背部"
+      ],
+      "stabilizer": [
+        "竖脊肌",
+        "腹横肌",
+        "肩袖"
+      ]
+    },
+    "equipment": [
+      "barbell",
+      "squat-rack"
+    ],
+    "difficulty": 4,
+    "key_points": [
+      "杠铃放置于前三角肌上，手肘高抬与地面平行",
+      "握距与肩同宽，可交叉握或清洁握",
+      "下蹲时躯干更加直立，因重心在身体前方",
+      "膝盖前推幅度更大，踝关节灵活性要求高",
+      "全程保持手肘高度，防止杠铃滚落"
+    ],
+    "common_mistakes": [
+      "手肘下沉导致杠铃滚落",
+      "踝关节灵活性不足导致脚跟抬起",
+      "躯干过度前倾",
+      "膝盖内扣"
+    ],
+    "breathing": "Valsalva 呼吸法，下蹲前吸气憋气，起立后呼气",
+    "sets_reps": {
+      "strength": "4-5组 × 3-5次",
+      "hypertrophy": "3-4组 × 6-10次",
+      "endurance": "3组 × 12-15次"
+    },
+    "related": [
+      "squat-barbell-back",
+      "squat-goblet",
+      "push-v-ohp-barbell"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a barbell front squat, barbell resting on front deltoids with elbows raised high parallel to floor. Feet shoulder-width. Descent: very upright torso, knees travel forward, deep squat. Ascent: drives back to standing, elbows stay high throughout. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs a barbell front squat facing camera, barbell on front deltoids, elbows raised high. Feet shoulder-width. Descent: knees track outward, deep squat. Ascent: back to standing. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "hinge-rdl-db",
+    "name": {
+      "zh": "哑铃罗马尼亚硬拉",
+      "en": "Dumbbell Romanian Deadlift"
+    },
+    "movement_pattern": "hinge",
+    "muscles": {
+      "primary": [
+        "腘绳肌",
+        "臀大肌"
+      ],
+      "secondary": [
+        "竖脊肌",
+        "内收肌"
+      ],
+      "stabilizer": [
+        "腹横肌",
+        "斜方肌下束"
+      ]
+    },
+    "equipment": [
+      "dumbbell"
+    ],
+    "difficulty": 2,
+    "key_points": [
+      "站立，双手握哑铃于大腿前，掌心朝向身体",
+      "髋部向后推，保持脊柱中立，略微屈膝",
+      "哑铃沿腿部前侧向下滑，感受腘绳肌拉伸",
+      "下降至小腿中部或感受到明显拉伸感时停止",
+      "臀部向前推，回到起立位置"
+    ],
+    "common_mistakes": [
+      "腰椎弯曲（猫背）",
+      "膝盖伸得太直导致腘绳肌过度拉伸受伤",
+      "哑铃远离腿部",
+      "用腰而不是臀部发力起立"
+    ],
+    "breathing": "下降时吸气，起立时呼气",
+    "sets_reps": {
+      "strength": "4组 × 6-8次",
+      "hypertrophy": "3组 × 10-12次",
+      "endurance": "3组 × 15次"
+    },
+    "related": [
+      "hinge-deadlift",
+      "hinge-hip-thrust",
+      "squat-bulgarian"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a dumbbell Romanian deadlift. Standing, dumbbells held in front of thighs, palms facing body. Hinge: hips push back, knees slightly bent, neutral spine, dumbbells slide down legs. Descent until strong hamstring stretch. Ascent: hips drive forward back to standing. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, front view. An athletic person performs a dumbbell Romanian deadlift facing camera, dumbbells at thighs. Controlled hip hinge, spine neutral, controlled descent and ascent. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "hinge-deadlift",
+    "name": {
+      "zh": "传统硬拉",
+      "en": "Conventional Deadlift"
+    },
+    "movement_pattern": "hinge",
+    "muscles": {
+      "primary": [
+        "臀大肌",
+        "腘绳肌",
+        "竖脊肌"
+      ],
+      "secondary": [
+        "股四头肌",
+        "斜方肌",
+        "背阔肌"
+      ],
+      "stabilizer": [
+        "腹横肌",
+        "前锯肌"
+      ]
+    },
+    "equipment": [
+      "barbell"
+    ],
+    "difficulty": 4,
+    "key_points": [
+      "杠在脚背中段正上方，距胫骨约2-3cm",
+      "屈髋屈膝握杆，肩胛骨在杠铃正上方",
+      "背阔肌收紧（想象夹橘子），脊柱中立",
+      "起拉时髋肩同步上升，杠铃贴腿而上",
+      "锁定时臀肌收紧，髋部完全伸展，不过伸腰椎"
+    ],
+    "common_mistakes": [
+      "杠铃离身体太远导致腰椎代偿",
+      "起拉时髋部先升高（变成直腿硬拉）",
+      "腰椎弯曲",
+      "锁定时过度向后仰"
+    ],
+    "breathing": "起拉前深吸气 Valsalva，放下后呼气",
+    "sets_reps": {
+      "strength": "4-5组 × 1-5次",
+      "hypertrophy": "3-4组 × 6-8次",
+      "endurance": "3组 × 10-12次"
+    },
+    "related": [
+      "hinge-rdl-db",
+      "squat-barbell-back",
+      "pull-h-row-barbell"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a conventional barbell deadlift. Setup: feet hip-width, barbell over mid-foot, hinge down to grip bar, neutral spine, lats engaged. Pull: hips and shoulders rise together, bar stays close to legs. Lockout: hips fully extended, standing tall. Controlled lower back to floor. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs a conventional deadlift facing camera. Grips barbell with shoulder-width stance, pulls from floor to full lockout standing, then lowers with control. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "hinge-hip-thrust",
+    "name": {
+      "zh": "臀推",
+      "en": "Hip Thrust"
+    },
+    "movement_pattern": "hinge",
+    "muscles": {
+      "primary": [
+        "臀大肌"
+      ],
+      "secondary": [
+        "腘绳肌",
+        "股四头肌"
+      ],
+      "stabilizer": [
+        "腹横肌",
+        "臀中肌"
+      ]
+    },
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "difficulty": 2,
+    "key_points": [
+      "上背部（肩胛骨下缘）搭在凳子边缘",
+      "杠铃置于髋骨处，使用软垫保护",
+      "双脚踩地，膝盖约90度弯曲",
+      "臀部向上推至髋部完全伸展，身体与地面平行",
+      "顶端停顿1-2秒感受臀肌收缩，然后控制下降"
+    ],
+    "common_mistakes": [
+      "下背部过伸而非臀部发力",
+      "凳子高度不对导致动作受限",
+      "膝盖外翻或内扣",
+      "顶端没有完全锁定"
+    ],
+    "breathing": "上推时呼气，下降时吸气",
+    "sets_reps": {
+      "strength": "4组 × 6-8次",
+      "hypertrophy": "3组 × 10-15次",
+      "endurance": "3组 × 20次"
+    },
+    "related": [
+      "hinge-rdl-db",
+      "squat-bulgarian",
+      "squat-bodyweight"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a barbell hip thrust. Upper back against bench edge, barbell across hips with pad, feet flat on floor, knees bent 90 degrees. Thrust: hips drive upward to full extension, body parallel to floor, glutes fully contracted, top pause 1-2 seconds. Controlled lower. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, front view. An athletic person performs a barbell hip thrust, upper back on bench, facing camera. Hips thrust upward to full extension, knees stay wide, glutes contracted at top. Controlled descent. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "hinge-kb-swing",
+    "name": {
+      "zh": "壶铃摆",
+      "en": "Kettlebell Swing"
+    },
+    "movement_pattern": "hinge",
+    "muscles": {
+      "primary": [
+        "臀大肌",
+        "腘绳肌"
+      ],
+      "secondary": [
+        "竖脊肌",
+        "核心",
+        "肩部"
+      ],
+      "stabilizer": [
+        "背阔肌",
+        "前锯肌"
+      ]
+    },
+    "equipment": [
+      "kettlebell"
+    ],
+    "difficulty": 3,
+    "key_points": [
+      "双脚略宽于肩，脚尖微微外展",
+      "壶铃置于双脚前方约30cm处",
+      "用髋铰链而非蹲的方式启动，臀部向后推",
+      "用髋部爆发性向前推动壶铃，手臂不主动抬举",
+      "壶铃摆至肩膀高度时臀肌完全收缩锁定，然后控制回落"
+    ],
+    "common_mistakes": [
+      "用手臂抬举而非髋部发力",
+      "蹲式而非铰链式启动",
+      "腰椎过伸或屈曲",
+      "壶铃回落时没有控制，冲击下背部"
+    ],
+    "breathing": "壶铃下摆时吸气，上摆时呼气",
+    "sets_reps": {
+      "strength": "5组 × 5次（重量）",
+      "hypertrophy": "3组 × 15-20次",
+      "endurance": "4组 × 30次 / 计时30秒"
+    },
+    "related": [
+      "hinge-deadlift",
+      "hinge-rdl-db",
+      "hinge-hip-thrust"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a kettlebell swing. Feet slightly wider than shoulder-width. Hinge: hips push back explosively, kettlebell swings back between legs. Drive: powerful hip extension propels kettlebell forward and upward to shoulder height, glutes fully contracted at top. Kettlebell descends and hips hinge back again. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs a kettlebell swing facing camera. Explosive hip hinge drives kettlebell from between legs up to shoulder height, then controlled return. Body upright at top, hinge position at bottom. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "hinge-goodmorning",
+    "name": {
+      "zh": "早安式",
+      "en": "Good Morning"
+    },
+    "movement_pattern": "hinge",
+    "muscles": {
+      "primary": [
+        "腘绳肌",
+        "竖脊肌"
+      ],
+      "secondary": [
+        "臀大肌",
+        "内收肌"
+      ],
+      "stabilizer": [
+        "腹横肌",
+        "斜方肌"
+      ]
+    },
+    "equipment": [
+      "barbell"
+    ],
+    "difficulty": 3,
+    "key_points": [
+      "杠铃置于上斜方肌（与背蹲相同位置）",
+      "双脚与肩同宽，膝盖略微弯曲",
+      "髋部向后推，躯干前倾，保持脊柱绝对中立",
+      "下降至躯干接近平行地面或腘绳肌感到明显拉伸",
+      "臀部向前推，回到直立位"
+    ],
+    "common_mistakes": [
+      "腰椎弯曲（最常见且最危险的错误）",
+      "膝盖伸直太多",
+      "重量过大导致动作变形",
+      "颈部过伸"
+    ],
+    "breathing": "前倾时吸气，起立时呼气",
+    "sets_reps": {
+      "strength": "4组 × 5-6次",
+      "hypertrophy": "3组 × 8-12次",
+      "endurance": "3组 × 15次"
+    },
+    "related": [
+      "hinge-rdl-db",
+      "hinge-deadlift",
+      "squat-barbell-back"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a barbell good morning, barbell on upper traps. Feet shoulder-width, knees slightly bent. Hinge: hips push backward, torso leans forward maintaining perfectly neutral spine, until nearly parallel to floor. Ascent: hips drive forward, return to upright. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, front view. An athletic person performs a barbell good morning facing camera, barbell on upper back. Controlled forward hinge with neutral spine, then returns to standing. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "push-h-pushup",
+    "name": {
+      "zh": "标准俯卧撑",
+      "en": "Push-Up"
+    },
+    "movement_pattern": "horizontal-push",
+    "muscles": {
+      "primary": [
+        "胸大肌",
+        "三头肌"
+      ],
+      "secondary": [
+        "前三角肌"
+      ],
+      "stabilizer": [
+        "前锯肌",
+        "腹横肌",
+        "臀大肌"
+      ]
+    },
+    "equipment": [],
+    "difficulty": 1,
+    "key_points": [
+      "双手略宽于肩，手指朝前或微微外展",
+      "全身保持一条直线，从头到脚跟",
+      "手肘下降时约与躯干成45度角，不要完全外展",
+      "胸口几乎触地时停顿，然后推起至手臂完全伸直",
+      "核心和臀部全程收紧，不塌腰不翘臀"
+    ],
+    "common_mistakes": [
+      "塌腰（臀部下垂）",
+      "翘臀（臀部抬高）",
+      "手肘过度外展90度",
+      "头部前伸，颈部塌陷"
+    ],
+    "breathing": "下降时吸气，推起时呼气",
+    "sets_reps": {
+      "strength": "4组 × 5次（含负重）",
+      "hypertrophy": "3组 × 10-20次",
+      "endurance": "3组 × 最大次数"
+    },
+    "related": [
+      "push-h-bench-barbell",
+      "push-h-bench-db",
+      "core-plank"
+    ],
+    "videos": {
+      "side": "/videos/push-h-pushup/push-h-pushup-side.mp4",
+      "front": "/videos/push-h-pushup/push-h-pushup-front.mp4"
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a standard push-up. Start: high plank position, hands slightly wider than shoulder-width, body forming a straight line from head to heels, arms fully extended. Descent: controlled lowering, chest toward the floor, elbows at roughly 45 degrees from torso. Chest nearly touches the floor, then presses back up to start. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, front-low-angle view. An athletic person performs a standard push-up facing camera. Start: high plank with hands slightly wider than shoulder-width, body in a straight line. Descent: chest lowers toward the floor with controlled motion, full body visible throughout. Returns to start. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "push-h-bench-barbell",
+    "name": {
+      "zh": "杠铃卧推",
+      "en": "Barbell Bench Press"
+    },
+    "movement_pattern": "horizontal-push",
+    "muscles": {
+      "primary": [
+        "胸大肌（中下束）",
+        "三头肌"
+      ],
+      "secondary": [
+        "前三角肌"
+      ],
+      "stabilizer": [
+        "前锯肌",
+        "菱形肌",
+        "肩袖"
+      ]
+    },
+    "equipment": [
+      "barbell",
+      "bench",
+      "rack"
+    ],
+    "difficulty": 3,
+    "key_points": [
+      "仰卧于凳上，眼睛在杠铃正下方，自然拱背",
+      "双脚平踩地面，肩胛骨收拢下沉并贴于凳面",
+      "握距略宽于肩，下放至胸口下部（乳头连线）",
+      "手肘角度约45-75度，不要完全垂直躯干",
+      "推起时沿弧线轨迹，杠铃锁定在肩关节正上方"
+    ],
+    "common_mistakes": [
+      "肩胛骨没有回收导致肩关节受伤",
+      "杠铃触胸位置过高（触颈部）",
+      "手肘完全外展90度",
+      "臀部离开凳面借力"
+    ],
+    "breathing": "下放时吸气，推起时呼气（大重量使用 Valsalva）",
+    "sets_reps": {
+      "strength": "4-5组 × 3-5次",
+      "hypertrophy": "3-4组 × 8-12次",
+      "endurance": "3组 × 15次"
+    },
+    "related": [
+      "push-h-pushup",
+      "push-h-bench-db",
+      "push-h-cable-fly"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a barbell bench press lying on a flat bench. Barbell lowered from arms-extended position down to mid-chest (nipple line), elbows at 45-75 degrees from torso. Controlled descent, brief pause at chest, then pressed back up to lockout. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, front-overhead view angled down. An athletic person performs a barbell bench press lying on flat bench facing up. Barbell descends to mid-chest and is pressed back up. Feet flat on floor, even grip, controlled motion. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "push-h-bench-db",
+    "name": {
+      "zh": "哑铃卧推",
+      "en": "Dumbbell Bench Press"
+    },
+    "movement_pattern": "horizontal-push",
+    "muscles": {
+      "primary": [
+        "胸大肌",
+        "三头肌"
+      ],
+      "secondary": [
+        "前三角肌"
+      ],
+      "stabilizer": [
+        "肩袖",
+        "前锯肌"
+      ]
+    },
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "difficulty": 2,
+    "key_points": [
+      "仰卧于凳上，哑铃置于胸侧，掌心朝前",
+      "肩胛骨收拢下沉，自然拱背",
+      "下放时哑铃可略微旋转（顶端中立握，底端中立或旋后）",
+      "活动范围比杠铃更大，胸肌可以充分拉伸",
+      "推起至顶端时哑铃可以相互靠拢（增加峰值收缩）"
+    ],
+    "common_mistakes": [
+      "哑铃过重导致控制失误，损伤肩关节",
+      "两侧用力不均",
+      "肩胛骨没有固定",
+      "手腕向后折"
+    ],
+    "breathing": "下放时吸气，推起时呼气",
+    "sets_reps": {
+      "strength": "4组 × 6-8次",
+      "hypertrophy": "3组 × 10-15次",
+      "endurance": "3组 × 15-20次"
+    },
+    "related": [
+      "push-h-bench-barbell",
+      "push-h-pushup",
+      "push-h-cable-fly"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a dumbbell bench press on a flat bench, holding a dumbbell in each hand. Dumbbells lower to chest level with slight wrist rotation, elbows at 45 degrees. Pause at bottom, press up until dumbbells nearly touch at top. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, angled front view. An athletic person performs a dumbbell bench press lying on flat bench facing up. Two dumbbells descend to chest level and are pressed back up, hands nearly touching at top. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "push-h-cable-fly",
+    "name": {
+      "zh": "绳索夹胸",
+      "en": "Cable Fly"
+    },
+    "movement_pattern": "horizontal-push",
+    "muscles": {
+      "primary": [
+        "胸大肌（内侧）"
+      ],
+      "secondary": [
+        "前三角肌"
+      ],
+      "stabilizer": [
+        "三头肌",
+        "肩袖"
+      ]
+    },
+    "equipment": [
+      "cable-machine"
+    ],
+    "difficulty": 2,
+    "key_points": [
+      "龙门架调至胸部高度，单手握绳索D环",
+      "站立或半弓步，躯干前倾约10-20度",
+      "双臂向中间画弧，手肘略微弯曲保持固定角度",
+      "在身体中线处停顿1-2秒，感受胸肌峰值收缩",
+      "控制绳索向后展开，充分拉伸胸肌"
+    ],
+    "common_mistakes": [
+      "手肘弯曲角度不固定（像推胸动作）",
+      "躯干过度前倾",
+      "借用上身摆动完成动作",
+      "没有在顶端停顿"
+    ],
+    "breathing": "展开时吸气，夹合时呼气",
+    "sets_reps": {
+      "strength": "不适合极重训练",
+      "hypertrophy": "3-4组 × 12-15次",
+      "endurance": "3组 × 20次"
+    },
+    "related": [
+      "push-h-bench-barbell",
+      "push-h-bench-db",
+      "push-h-pushup"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, side view. An athletic person performs a cable fly standing between two cable machines set at chest height. Arms extend out to sides in a wide arc, elbows slightly bent and fixed. Cables are brought together in front of chest in a hugging motion, brief pause at center, controlled return. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs a cable fly facing camera, cables set at chest height on both sides. Arms start wide and sweep together in front of chest, hands meet at center, pause, then open back out. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "push-v-ohp-barbell",
+    "name": {
+      "zh": "杠铃过头推举",
+      "en": "Barbell Overhead Press"
+    },
+    "movement_pattern": "vertical-push",
+    "muscles": {
+      "primary": [
+        "三角肌（前中束）",
+        "三头肌"
+      ],
+      "secondary": [
+        "上胸大肌",
+        "斜方肌上束"
+      ],
+      "stabilizer": [
+        "肩袖",
+        "竖脊肌",
+        "腹横肌"
+      ]
+    },
+    "equipment": [
+      "barbell"
+    ],
+    "difficulty": 3,
+    "key_points": [
+      "杠铃置于锁骨处，握距略宽于肩",
+      "站立，核心收紧，臀肌夹紧稳定躯干",
+      "推举时杠铃轨迹微微向后绕过头部，不是垂直上升",
+      "顶端杠铃在耳朵正上方，手臂完全锁定，肩胛上旋",
+      "下放至锁骨，保持全程控制"
+    ],
+    "common_mistakes": [
+      "腰椎过伸借力（用下背部拱起代替肩部力量）",
+      "杠铃轨迹向前而不是垂直或略向后",
+      "没有完全锁定顶端",
+      "手腕向后折"
+    ],
+    "breathing": "推举时呼气，下放时吸气",
+    "sets_reps": {
+      "strength": "4-5组 × 3-5次",
+      "hypertrophy": "3-4组 × 6-10次",
+      "endurance": "3组 × 12-15次"
+    },
+    "related": [
+      "push-v-ohp-db",
+      "push-v-lateral-raise",
+      "pull-v-pullup"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a standing barbell overhead press. Barbell at collarbone level, grip slightly wider than shoulders. Press: bar travels slightly backward over head, arms lock out with bar directly over ears. Core braced, glutes tight. Controlled lower back to collarbone. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs a standing barbell overhead press facing camera. Barbell pressed from shoulder level up overhead to full arm lockout, then lowered with control. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "push-v-ohp-db",
+    "name": {
+      "zh": "哑铃肩推",
+      "en": "Dumbbell Shoulder Press"
+    },
+    "movement_pattern": "vertical-push",
+    "muscles": {
+      "primary": [
+        "三角肌（前中束）",
+        "三头肌"
+      ],
+      "secondary": [
+        "上胸大肌",
+        "斜方肌上束"
+      ],
+      "stabilizer": [
+        "肩袖",
+        "核心"
+      ]
+    },
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "difficulty": 2,
+    "key_points": [
+      "坐于有靠背的凳上，哑铃置于耳朵两侧，掌心朝前",
+      "推举时哑铃可以略微内收，顶端时哑铃距离缩短",
+      "不要完全锁死手肘，保留微小弯曲",
+      "控制下放至哑铃与耳朵齐平，充分拉伸三角肌",
+      "躯干保持直立，不借用背部弯曲"
+    ],
+    "common_mistakes": [
+      "下放不足，动作幅度过短",
+      "躯干后仰借力",
+      "两侧不对称",
+      "颈部前伸"
+    ],
+    "breathing": "推举时呼气，下放时吸气",
+    "sets_reps": {
+      "strength": "4组 × 6-8次",
+      "hypertrophy": "3组 × 10-12次",
+      "endurance": "3组 × 15次"
+    },
+    "related": [
+      "push-v-ohp-barbell",
+      "push-v-lateral-raise",
+      "pull-h-facepull"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, side view. An athletic person performs a seated dumbbell shoulder press on an upright bench. Dumbbells at ear level, palms forward. Pressed overhead until arms nearly locked out, slight inward arc. Controlled lower back to start. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs a seated dumbbell shoulder press facing camera. Both dumbbells pressed from ear level up overhead simultaneously, slight inward travel at top. Controlled descent. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "push-v-lateral-raise",
+    "name": {
+      "zh": "哑铃侧平举",
+      "en": "Lateral Raise"
+    },
+    "movement_pattern": "vertical-push",
+    "muscles": {
+      "primary": [
+        "三角肌中束"
+      ],
+      "secondary": [
+        "三角肌前后束",
+        "斜方肌上束"
+      ],
+      "stabilizer": [
+        "肩袖",
+        "核心"
+      ]
+    },
+    "equipment": [
+      "dumbbell"
+    ],
+    "difficulty": 1,
+    "key_points": [
+      "站立，躯干微微前倾约10-15度",
+      "手肘略微弯曲（约10-15度），保持全程固定",
+      "向两侧平举哑铃，上升至与肩齐平（不超过）",
+      "大拇指一侧略低于小拇指一侧，哑铃前倾有助于孤立中束",
+      "1-2秒缓慢控制下放，不要甩回"
+    ],
+    "common_mistakes": [
+      "重量过大，用斜方肌代偿（耸肩完成动作）",
+      "手肘弯曲过多变成划船动作",
+      "上举超过肩膀高度",
+      "借用躯干摆动"
+    ],
+    "breathing": "上举时呼气，下放时吸气",
+    "sets_reps": {
+      "strength": "不适合极重训练",
+      "hypertrophy": "3-4组 × 12-15次",
+      "endurance": "3组 × 20-25次"
+    },
+    "related": [
+      "push-v-ohp-db",
+      "push-v-ohp-barbell",
+      "pull-h-facepull"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, side view. An athletic person performs a dumbbell lateral raise standing. Slight forward lean, elbows slightly bent and fixed. Dumbbells raised from sides up to shoulder height in a smooth arc, thumbs slightly lower than pinkies. 2-second controlled descent back to sides. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs a dumbbell lateral raise facing camera. Arms rise from hips outward to shoulder level symmetrically, dumbbells tilt slightly forward. Slow controlled return. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "pull-h-row-barbell",
+    "name": {
+      "zh": "杠铃俯身划船",
+      "en": "Barbell Bent-Over Row"
+    },
+    "movement_pattern": "horizontal-pull",
+    "muscles": {
+      "primary": [
+        "背阔肌",
+        "菱形肌",
+        "斜方肌中下束"
+      ],
+      "secondary": [
+        "二头肌",
+        "后三角肌"
+      ],
+      "stabilizer": [
+        "竖脊肌",
+        "腹横肌"
+      ]
+    },
+    "equipment": [
+      "barbell"
+    ],
+    "difficulty": 3,
+    "key_points": [
+      "双脚与肩同宽，髋铰链前倾至约45度，脊柱中立",
+      "握距与肩同宽或略宽，可正握或反握",
+      "下拉时以肘部为发力点，肘部向后方驱动",
+      "杠铃拉至下腹部（腹股沟区域），不是上腹",
+      "顶端停顿1秒感受背部收缩，控制下放"
+    ],
+    "common_mistakes": [
+      "躯干过于竖立变成直立划船",
+      "用二头肌借力而非背部主导",
+      "腰椎弯曲",
+      "借用躯干摆动弹起杠铃"
+    ],
+    "breathing": "拉起时呼气，下放时吸气",
+    "sets_reps": {
+      "strength": "4-5组 × 4-6次",
+      "hypertrophy": "3-4组 × 8-12次",
+      "endurance": "3组 × 15次"
+    },
+    "related": [
+      "pull-h-row-db",
+      "pull-h-row-cable",
+      "pull-v-pullup"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a barbell bent-over row. Hinge position at 45 degrees, neutral spine, barbell hanging at arms' length. Pull: elbows drive back, barbell pulled to lower abdomen. Top pause with shoulder blades retracted. Controlled lower. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, front-low view. An athletic person performs a barbell bent-over row facing camera at 45-degree hinge. Barbell pulled from hanging to abdomen level, back fully contracted, then lowered. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "pull-h-row-db",
+    "name": {
+      "zh": "单臂哑铃划船",
+      "en": "Single-Arm Dumbbell Row"
+    },
+    "movement_pattern": "horizontal-pull",
+    "muscles": {
+      "primary": [
+        "背阔肌",
+        "菱形肌"
+      ],
+      "secondary": [
+        "二头肌",
+        "后三角肌",
+        "斜方肌"
+      ],
+      "stabilizer": [
+        "竖脊肌",
+        "核心"
+      ]
+    },
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "difficulty": 2,
+    "key_points": [
+      "同侧手和膝盖支撑于凳上，躯干平行于地面",
+      "持哑铃的手臂自然下垂，肩胛骨放松",
+      "以肘部为发力点向后上方拉，哑铃朝向髋部",
+      "顶端时肘部高于背部，充分收缩背肌",
+      "全程躯干不要旋转"
+    ],
+    "common_mistakes": [
+      "躯干旋转过多借力",
+      "手肘朝外（激活后三角肌而非背阔）",
+      "没有充分的顶端收缩",
+      "用二头肌主导拉起"
+    ],
+    "breathing": "拉起时呼气，下放时吸气",
+    "sets_reps": {
+      "strength": "4组 × 6-8次/侧",
+      "hypertrophy": "3组 × 10-12次/侧",
+      "endurance": "3组 × 15次/侧"
+    },
+    "related": [
+      "pull-h-row-barbell",
+      "pull-h-row-cable",
+      "pull-v-pullup"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a single-arm dumbbell row with one knee and hand on a flat bench. Opposite arm holds dumbbell hanging straight down. Pull: elbow drives up and back, dumbbell pulled to hip. Top pause with lat contracted. Controlled lower. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, angled front view. An athletic person performs a single-arm dumbbell row on a bench, seen from slightly in front. Dumbbell pulled from hanging position up toward hip, back contracted at top. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "pull-h-row-cable",
+    "name": {
+      "zh": "坐姿绳索划船",
+      "en": "Seated Cable Row"
+    },
+    "movement_pattern": "horizontal-pull",
+    "muscles": {
+      "primary": [
+        "背阔肌",
+        "菱形肌",
+        "斜方肌中束"
+      ],
+      "secondary": [
+        "二头肌",
+        "后三角肌"
+      ],
+      "stabilizer": [
+        "竖脊肌",
+        "腹横肌"
+      ]
+    },
+    "equipment": [
+      "cable-machine"
+    ],
+    "difficulty": 2,
+    "key_points": [
+      "坐于划船器上，双脚踩踏板，膝盖微微弯曲",
+      "握 V 型把手，拉前躯干微微前倾以拉伸背部",
+      "以肘部为发力点向后拉，把手拉至腹部",
+      "顶端时肩胛骨完全收拢，挺胸，停顿1秒",
+      "控制回放，肩胛骨前伸时充分拉伸背部"
+    ],
+    "common_mistakes": [
+      "躯干过度后仰借力",
+      "用手臂肌肉而非背部主导",
+      "肩胛骨没有完全收拢",
+      "回放太快没有控制"
+    ],
+    "breathing": "拉起时呼气，回放时吸气",
+    "sets_reps": {
+      "strength": "4组 × 6-8次",
+      "hypertrophy": "3组 × 10-15次",
+      "endurance": "3组 × 15-20次"
+    },
+    "related": [
+      "pull-h-row-db",
+      "pull-h-row-barbell",
+      "pull-v-lat-pulldown"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, side view. An athletic person performs a seated cable row on a cable machine, feet on platform, knees slightly bent. Gripping V-bar handle. Pull: elbows drive back, handle pulled to abdomen, shoulder blades fully retracted. Brief hold, then controlled return with shoulder blades protracting. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs a seated cable row facing camera. Arms extend toward cable, then pull handle to abdomen, chest tall and back contracted. Controlled return. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "pull-h-facepull",
+    "name": {
+      "zh": "面拉",
+      "en": "Face Pull"
+    },
+    "movement_pattern": "horizontal-pull",
+    "muscles": {
+      "primary": [
+        "后三角肌",
+        "肩袖（冈下肌、小圆肌）"
+      ],
+      "secondary": [
+        "菱形肌",
+        "斜方肌中束"
+      ],
+      "stabilizer": [
+        "核心"
+      ]
+    },
+    "equipment": [
+      "cable-machine"
+    ],
+    "difficulty": 2,
+    "key_points": [
+      "龙门架调至面部高度，使用绳索把手",
+      "双手握绳索两端，掌心朝内",
+      "向后拉至面部高度，手肘保持高于肩膀",
+      "拉至终点时手腕外旋，大拇指朝向脑后方向",
+      "感受后三角肌和肩袖的收缩，控制回放"
+    ],
+    "common_mistakes": [
+      "手肘低于肩膀（目标肌群转移至背阔）",
+      "没有手腕外旋",
+      "重量过大导致形式崩坏",
+      "躯干后仰借力"
+    ],
+    "breathing": "拉起时呼气，回放时吸气",
+    "sets_reps": {
+      "strength": "不适合极重训练",
+      "hypertrophy": "3-4组 × 15次",
+      "endurance": "3组 × 20次"
+    },
+    "related": [
+      "push-v-lateral-raise",
+      "push-v-ohp-db",
+      "pull-h-row-cable"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, side view. An athletic person performs a face pull at a cable machine, rope attachment at face height. Pull: elbows rise high above shoulder level, rope pulled to forehead level, wrists externally rotate at end with thumbs pointing behind head. Brief hold, controlled return. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs a face pull facing camera. Rope handle starts extended, pulled toward face with elbows flaring high, wrists rotate outward at end position. Slow return. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "pull-v-pullup",
+    "name": {
+      "zh": "引体向上",
+      "en": "Pull-Up"
+    },
+    "movement_pattern": "vertical-pull",
+    "muscles": {
+      "primary": [
+        "背阔肌",
+        "大圆肌"
+      ],
+      "secondary": [
+        "二头肌",
+        "菱形肌",
+        "后三角肌"
+      ],
+      "stabilizer": [
+        "核心",
+        "前锯肌"
+      ]
+    },
+    "equipment": [
+      "pull-up-bar"
+    ],
+    "difficulty": 3,
+    "key_points": [
+      "正握（掌心朝前），握距略宽于肩",
+      "死垂起始，肩胛骨下压（不要耸肩）",
+      "以肘部向下向后驱动，想象把横杆拉向胸口",
+      "拉至下巴高于横杆或胸口接触横杆",
+      "全程控制，避免惯性甩动"
+    ],
+    "common_mistakes": [
+      "耸肩起始，没有激活背阔",
+      "只用手臂力量，忽视背部",
+      "动作幅度不足（不下放至死垂）",
+      "用惯性摆动"
+    ],
+    "breathing": "拉起时呼气，下放时吸气",
+    "sets_reps": {
+      "strength": "4-5组 × 3-5次（可负重）",
+      "hypertrophy": "3-4组 × 6-10次",
+      "endurance": "3组 × 最大次数"
+    },
+    "related": [
+      "pull-v-chinup",
+      "pull-v-lat-pulldown",
+      "pull-h-row-barbell"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, side view. An athletic person performs a pull-up on a horizontal bar. Start: dead hang, overhand grip slightly wider than shoulders. Pull: elbows drive down and back, chin rises above bar, chest approaches bar. Full pause at top. Controlled lower to dead hang. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs a pull-up facing camera, overhand grip. Rises from dead hang until chin clears bar, body stable, then lowers with control back to full hang. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "pull-v-chinup",
+    "name": {
+      "zh": "反握引体向上",
+      "en": "Chin-Up"
+    },
+    "movement_pattern": "vertical-pull",
+    "muscles": {
+      "primary": [
+        "背阔肌",
+        "二头肌"
+      ],
+      "secondary": [
+        "大圆肌",
+        "菱形肌"
+      ],
+      "stabilizer": [
+        "核心",
+        "前锯肌"
+      ]
+    },
+    "equipment": [
+      "pull-up-bar"
+    ],
+    "difficulty": 3,
+    "key_points": [
+      "反握（掌心朝向自己），握距与肩同宽",
+      "死垂起始，背阔肌激活肩胛下压",
+      "拉至下巴过杆，胸口尽量靠近横杆",
+      "相比正握引体，二头肌参与度更高",
+      "全程控制，特别注意离心阶段"
+    ],
+    "common_mistakes": [
+      "握距过宽（反握过宽对腕关节施压）",
+      "动作不完整，不下放至死垂",
+      "过度使用二头肌而忽视背阔激活",
+      "身体摆动"
+    ],
+    "breathing": "拉起时呼气，下放时吸气",
+    "sets_reps": {
+      "strength": "4组 × 5次（可负重）",
+      "hypertrophy": "3组 × 8-12次",
+      "endurance": "3组 × 最大次数"
+    },
+    "related": [
+      "pull-v-pullup",
+      "pull-v-lat-pulldown",
+      "pull-h-row-db"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, side view. An athletic person performs a chin-up with underhand (supinated) grip, shoulder-width. Start: dead hang. Pull: elbows draw back, chin rises above bar, slight upper body lean back. Controlled lower to full dead hang. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs a chin-up facing camera, palms facing toward them, shoulder-width grip. Pulls from dead hang until chin clears bar, then lowers with control. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "pull-v-lat-pulldown",
+    "name": {
+      "zh": "高位下拉",
+      "en": "Lat Pulldown"
+    },
+    "movement_pattern": "vertical-pull",
+    "muscles": {
+      "primary": [
+        "背阔肌"
+      ],
+      "secondary": [
+        "二头肌",
+        "菱形肌",
+        "大圆肌"
+      ],
+      "stabilizer": [
+        "核心",
+        "前锯肌"
+      ]
+    },
+    "equipment": [
+      "cable-machine"
+    ],
+    "difficulty": 2,
+    "key_points": [
+      "宽握正握，大腿固定在护腿垫下",
+      "颈部微微后仰，胸口朝向把手方向",
+      "以肘部向下向后驱动，把手拉至锁骨",
+      "下拉到底时顶端收缩停顿1-2秒",
+      "控制回放，感受背阔肌充分拉伸"
+    ],
+    "common_mistakes": [
+      "把手拉至脑后（增加颈椎受伤风险）",
+      "躯干后仰过多",
+      "用二头肌主导而非背阔",
+      "回放太快没有离心控制"
+    ],
+    "breathing": "下拉时呼气，回放时吸气",
+    "sets_reps": {
+      "strength": "4组 × 6-8次",
+      "hypertrophy": "3组 × 10-15次",
+      "endurance": "3组 × 15-20次"
+    },
+    "related": [
+      "pull-v-pullup",
+      "pull-v-chinup",
+      "pull-h-row-cable"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, side view. An athletic person performs a lat pulldown at a cable machine, seated, wide overhand grip on bar. Torso slightly reclined, chest angled toward bar. Pull: elbows drive down and back, bar pulled to collarbone. Pause at bottom, controlled return as lats fully stretch. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs a lat pulldown facing camera, wide bar pulled down from overhead to collarbone level, shoulder blades retracted at bottom. Slow controlled ascent back up. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "pull-v-straight-arm",
+    "name": {
+      "zh": "直臂下压",
+      "en": "Straight-Arm Pulldown"
+    },
+    "movement_pattern": "vertical-pull",
+    "muscles": {
+      "primary": [
+        "背阔肌"
+      ],
+      "secondary": [
+        "大圆肌",
+        "三头肌长头"
+      ],
+      "stabilizer": [
+        "核心",
+        "前锯肌"
+      ]
+    },
+    "equipment": [
+      "cable-machine"
+    ],
+    "difficulty": 2,
+    "key_points": [
+      "龙门架调至顶部，握直杆或弯杆",
+      "身体微微前倾，手臂伸直保持轻微弯曲（不锁死）",
+      "以背阔肌发力，将杆从头顶位置下压至大腿两侧",
+      "全程手肘保持固定角度，不弯曲",
+      "下压到底时停顿1秒感受背阔收缩"
+    ],
+    "common_mistakes": [
+      "手肘弯曲变成三头肌下压",
+      "用躯干前倾帮助完成",
+      "动作幅度不足，不上举至充分拉伸位",
+      "重量过大导致形式崩坏"
+    ],
+    "breathing": "下压时呼气，上举时吸气",
+    "sets_reps": {
+      "strength": "不适合极重训练",
+      "hypertrophy": "3-4组 × 12-15次",
+      "endurance": "3组 × 15-20次"
+    },
+    "related": [
+      "pull-v-lat-pulldown",
+      "pull-v-pullup",
+      "pull-h-row-cable"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, side view. An athletic person performs a straight-arm pulldown at a high cable station. Arms raised toward cable, slight elbow bend fixed. Lats contract to sweep bar from overhead down to thighs in an arc. Brief hold at bottom, controlled return. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, front-low view. An athletic person performs a straight-arm pulldown facing camera, cable bar overhead. Arms sweep downward in wide arc to thighs, back contracted. Controlled return overhead. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "core-plank",
+    "name": {
+      "zh": "平板支撑",
+      "en": "Plank"
+    },
+    "movement_pattern": "core",
+    "muscles": {
+      "primary": [
+        "腹横肌",
+        "腹直肌"
+      ],
+      "secondary": [
+        "竖脊肌",
+        "臀大肌"
+      ],
+      "stabilizer": [
+        "肩袖",
+        "前锯肌",
+        "股四头肌"
+      ]
+    },
+    "equipment": [],
+    "difficulty": 1,
+    "key_points": [
+      "前臂支撑，肘部在肩膀正下方",
+      "全身保持一条直线：从头到脚跟",
+      "臀部下压防止塌腰，但也不要翘臀",
+      "颈部保持中立，不低头不仰头",
+      "腹部向内收、向上提，不是向外鼓"
+    ],
+    "common_mistakes": [
+      "臀部下垂（塌腰）",
+      "臀部抬高（翘臀）",
+      "头部下垂或颈部紧绷",
+      "憋气（保持正常呼吸）"
+    ],
+    "breathing": "保持正常呼吸，不憋气",
+    "sets_reps": {
+      "strength": "3-5组 × 20-30秒",
+      "hypertrophy": "3组 × 45-60秒",
+      "endurance": "3组 × 90-120秒"
+    },
+    "related": [
+      "core-deadbug",
+      "push-h-pushup",
+      "core-ab-wheel"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person holds a forearm plank position. Elbows directly under shoulders, body forming a perfectly straight line from head to heels. Hips neither sagging nor raised. Core braced, glutes engaged. Steady hold position, subtle breathing visible. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, front view. An athletic person holds a forearm plank facing camera, forearms parallel, body in straight line. Core engaged, hips level. Steady hold position. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "core-deadbug",
+    "name": {
+      "zh": "死虫式",
+      "en": "Dead Bug"
+    },
+    "movement_pattern": "core",
+    "muscles": {
+      "primary": [
+        "腹横肌",
+        "腹直肌"
+      ],
+      "secondary": [
+        "髋屈肌",
+        "竖脊肌"
+      ],
+      "stabilizer": [
+        "肩袖",
+        "核心深层稳定肌"
+      ]
+    },
+    "equipment": [],
+    "difficulty": 2,
+    "key_points": [
+      "仰卧，下背部贴紧地面（全程保持）",
+      "手臂垂直举起，膝盖弯曲90度抬起",
+      "对侧手臂与腿同步向远端伸展（右手 + 左腿）",
+      "伸展时下背部不能离开地面",
+      "收回后换对侧，缓慢控制，每次约3-4秒"
+    ],
+    "common_mistakes": [
+      "下背部拱起离地",
+      "动作太快靠惯性而非控制",
+      "手臂和腿不对称伸展",
+      "憋气"
+    ],
+    "breathing": "伸展时呼气，收回时吸气",
+    "sets_reps": {
+      "strength": "3组 × 5次/侧",
+      "hypertrophy": "3组 × 8-10次/侧",
+      "endurance": "3组 × 12次/侧"
+    },
+    "related": [
+      "core-plank",
+      "core-pallof-press",
+      "core-ab-wheel"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs a dead bug lying on back. Back pressed flat to floor, arms vertical, knees bent 90 degrees raised. Opposite arm and leg slowly extend outward in a controlled arc — right arm reaches back overhead while left leg extends forward — lower back never lifts from floor. Return and alternate sides. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, overhead-angled front view. An athletic person performs a dead bug lying on back facing up. Arms and matching legs start raised, opposite limbs extend outward and return, back stays flat. Controlled tempo. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "core-hanging-knee",
+    "name": {
+      "zh": "悬挂抬膝",
+      "en": "Hanging Knee Raise"
+    },
+    "movement_pattern": "core",
+    "muscles": {
+      "primary": [
+        "腹直肌（下段）",
+        "髋屈肌"
+      ],
+      "secondary": [
+        "腹横肌",
+        "前锯肌"
+      ],
+      "stabilizer": [
+        "握力肌群",
+        "肩袖"
+      ]
+    },
+    "equipment": [
+      "pull-up-bar"
+    ],
+    "difficulty": 2,
+    "key_points": [
+      "双手握杆，身体自然下垂，轻度收腹",
+      "以腹肌发力将膝盖拉向胸口，而非单纯屈髋",
+      "上升至骨盆后倾（下背部略微向上弯曲）",
+      "顶端停顿1秒，然后控制下放至完全伸直",
+      "避免身体摆动，保持静止后再做下一次"
+    ],
+    "common_mistakes": [
+      "借用身体摆动的惯性",
+      "只是屈髋而没有腹肌主动卷曲",
+      "下放太快，没有离心控制",
+      "没有完全伸直就开始下一次"
+    ],
+    "breathing": "抬起时呼气，下放时吸气",
+    "sets_reps": {
+      "strength": "3-4组 × 8次",
+      "hypertrophy": "3组 × 12-15次",
+      "endurance": "3组 × 20次"
+    },
+    "related": [
+      "core-ab-wheel",
+      "core-plank",
+      "pull-v-pullup"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs hanging knee raises on a pull-up bar. Start: dead hang. Core contracts, knees drawn up to chest with pelvis tilting posteriorly (lower back slightly rounds). Brief hold at top, controlled lower to full hang. No body swing. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, direct front view. An athletic person performs hanging knee raises facing camera. Hanging from bar, knees drawn symmetrically up toward chest, pause at top, lower with control. Stable, no swinging. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "core-ab-wheel",
+    "name": {
+      "zh": "腹轮",
+      "en": "Ab Wheel Rollout"
+    },
+    "movement_pattern": "core",
+    "muscles": {
+      "primary": [
+        "腹直肌",
+        "腹横肌"
+      ],
+      "secondary": [
+        "背阔肌",
+        "三头肌"
+      ],
+      "stabilizer": [
+        "竖脊肌",
+        "肩袖"
+      ]
+    },
+    "equipment": [
+      "ab-wheel"
+    ],
+    "difficulty": 3,
+    "key_points": [
+      "跪姿起始（初学），腹轮在膝盖正下方",
+      "核心收紧，向前滚动时躯干保持中立脊柱",
+      "滚动至身体接近但不触地（保持张力）",
+      "用腹肌收缩将身体拉回，不是靠手臂推",
+      "高级者可从站立位开始"
+    ],
+    "common_mistakes": [
+      "腰椎塌陷（最危险的形式错误）",
+      "用手臂推回而非腹肌拉回",
+      "滚动过远超出控制范围",
+      "初学者跳过跪姿版本"
+    ],
+    "breathing": "前滚时吸气，收回时呼气",
+    "sets_reps": {
+      "strength": "3-4组 × 5-8次",
+      "hypertrophy": "3组 × 10-12次",
+      "endurance": "3组 × 15次"
+    },
+    "related": [
+      "core-plank",
+      "core-hanging-knee",
+      "core-deadbug"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, strict side view. An athletic person performs an ab wheel rollout from a kneeling position. Wheel starts under shoulders, core braced. Roll forward: body extends into a long lean line, hips and torso extended toward floor while maintaining neutral spine. Roll back: abs contract to pull wheel back to knees. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, low front view. An athletic person performs a kneeling ab wheel rollout facing camera. Ab wheel rolls away from camera as body extends forward, then core pulls it back. Full controlled range. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  },
+  {
+    "id": "core-pallof-press",
+    "name": {
+      "zh": "Pallof 推举",
+      "en": "Pallof Press"
+    },
+    "movement_pattern": "core",
+    "muscles": {
+      "primary": [
+        "腹横肌",
+        "腹斜肌"
+      ],
+      "secondary": [
+        "竖脊肌",
+        "臀中肌"
+      ],
+      "stabilizer": [
+        "肩袖",
+        "核心深层肌群"
+      ]
+    },
+    "equipment": [
+      "cable-machine"
+    ],
+    "difficulty": 2,
+    "key_points": [
+      "站于龙门架侧面，绳索调至胸口高度",
+      "侧身站立，双手握绳索把手置于胸口",
+      "推出时手臂完全伸直，抵抗绳索拉力保持躯干正面朝前",
+      "保持停顿1-2秒后收回，全程核心抗旋转",
+      "身体不能随绳索方向旋转，这是动作的核心目的"
+    ],
+    "common_mistakes": [
+      "躯干随绳索旋转（失去抗旋转效果）",
+      "憋气",
+      "站距过近导致难度过低",
+      "上半身倾斜而非保持竖直"
+    ],
+    "breathing": "推出时呼气，收回时吸气，全程核心收紧",
+    "sets_reps": {
+      "strength": "3-4组 × 8次/侧",
+      "hypertrophy": "3组 × 12次/侧",
+      "endurance": "3组 × 15次/侧"
+    },
+    "related": [
+      "core-deadbug",
+      "core-plank",
+      "pull-h-row-cable"
+    ],
+    "videos": {
+      "side": "",
+      "front": ""
+    },
+    "_prompts": {
+      "side": "Slow-motion seamless loop, side view. An athletic person performs a Pallof press standing sideways to a cable machine. Handles at chest height, cable pulling from the side. Arms extend fully forward against the rotational pull, hold 1-2 seconds, return to chest. Torso stays perfectly square throughout. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style.",
+      "front": "Slow-motion seamless loop, front view. An athletic person performs a Pallof press facing camera, cable to one side. Hands push forward from chest to full arm extension resisting the rotation pull, pause, pull back to chest. Body stays upright and square. Pure white studio background, soft even lighting, dark charcoal athletic shorts and fitted tank top, full body in frame, 9:16 vertical portrait aspect ratio, 4K, clean fitness instruction style."
+    }
+  }
+]
