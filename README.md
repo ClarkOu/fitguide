@@ -1,118 +1,120 @@
 # FitGuide
 
-移动端优先的健身动作讲解 Web 应用。30 个经典动作 × 标准演示视频 × AI 生成内容，从数据到视频全流程自动化。
+English | [中文](README.zh.md)
+
+A mobile-first fitness exercise library with AI-generated demonstration videos. 30 exercises × dual-angle slow-motion videos × fully automated content pipeline.
 
 ---
 
-## 功能
+## Features
 
-- **动作库** — 30 个动作，按运动模式分类（深蹲/髋铰链/推/拉/核心），含肌肉图、要点、常见错误、组数方案
-- **侧面 / 正面双角度视频** — 慢动作循环演示，由 Seedance 2.0 文生视频 API 批量生成
-- **训练计划** — 4 套预设方案（3天全身 / 4天上下肢 / 3天PPL / 2天极简），支持选择并追踪进度
-- **今日训练** — 按当前计划展示当天动作，支持逐项打卡
-- **历史记录** — 打卡日历视图
-- **用户认证** — 邮箱登录，数据存储于 Supabase
-
----
-
-## 技术栈
-
-| 层级 | 技术 |
-|------|------|
-| 前端 | 纯 HTML / CSS / JS，无框架 |
-| 托管 | Cloudflare Pages |
-| 用户数据 | Supabase（Auth + PostgreSQL） |
-| 视频存储 | Cloudflare R2 |
-| 埋点分析 | Cloudflare Workers + Analytics Engine |
-| 视频生成 | Seedance 2.0（火山引擎 ARK API） |
+- **Exercise Library** — 30 exercises categorized by movement pattern (Squat / Hinge / Push / Pull / Core), with muscle groups, key points, common mistakes, and set/rep schemes
+- **Dual-Angle Videos** — Side and front view slow-motion loops, batch-generated via the Seedance 2.0 text-to-video API
+- **Training Plans** — 4 preset programs (3-day Full Body / 4-day Upper-Lower / 3-day PPL / 2-day Minimal), with plan selection and week tracking
+- **Today's Workout** — Shows the day's exercises based on your active plan, with per-exercise check-off
+- **History** — Calendar view of completed workouts
+- **User Auth** — Email login, data stored in Supabase
 
 ---
 
-## 项目结构
+## Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Frontend | Vanilla HTML / CSS / JS, no framework |
+| Hosting | Cloudflare Pages |
+| User Data | Supabase (Auth + PostgreSQL) |
+| Video Storage | Cloudflare R2 |
+| Analytics | Cloudflare Workers + Analytics Engine |
+| Video Generation | Seedance 2.0 (VolcEngine ARK API) |
+
+---
+
+## Project Structure
 
 ```
 public/
-├── index.html          # 动作库首页
-├── exercise.html       # 动作详情页（?id= 或 #exercise-id）
-├── plans.html          # 训练计划页
-├── today.html          # 今日训练页
-├── history.html        # 历史打卡页
-├── auth.html           # 登录 / 注册页
+├── index.html          # Exercise library home
+├── exercise.html       # Exercise detail page (#exercise-id)
+├── plans.html          # Training plans page
+├── today.html          # Today's workout page
+├── history.html        # Workout history page
+├── auth.html           # Login / signup page
 ├── css/style.css
 ├── js/
-│   ├── data.js         # 数据加载 + 常量
-│   ├── exercise.js     # 动作详情逻辑
-│   ├── plans.js        # 训练计划逻辑
-│   ├── today.js        # 今日训练逻辑
-│   ├── history.js      # 历史记录逻辑
-│   ├── index.js        # 首页逻辑
-│   └── auth.js         # Supabase 认证
+│   ├── data.js         # Data loading + constants
+│   ├── exercise.js     # Exercise detail logic
+│   ├── plans.js        # Training plans logic
+│   ├── today.js        # Today's workout logic
+│   ├── history.js      # History logic
+│   ├── index.js        # Home page logic
+│   └── auth.js         # Supabase auth
 ├── data/
-│   ├── exercises.json  # 30 个动作数据（含 _prompts 字段）
-│   └── plans.json      # 4 套训练计划
+│   ├── exercises.json  # 30 exercises (includes _prompts fields)
+│   └── plans.json      # 4 training plans
 └── videos/
     └── {exercise-id}/
         ├── {exercise-id}-side.mp4
         └── {exercise-id}-front.mp4
 
 scripts/
-├── inject-prompts.js   # 向 exercises.json 批量写入 Seedance prompt
-├── generate-videos.js  # 调用 Seedance API 批量生成视频
-└── upload-videos.js    # 下载视频并上传至 Cloudflare R2
+├── inject-prompts.js   # Write Seedance prompts into exercises.json
+├── generate-videos.js  # Call Seedance API to batch-generate videos
+└── upload-videos.js    # Download videos and upload to Cloudflare R2
 
 workers/
-└── track.js            # 埋点 Worker（/api/track）
+└── track.js            # Analytics Worker (/api/track)
 
 supabase/
-└── schema.sql          # 数据库表结构
+└── schema.sql          # Database schema
 ```
 
 ---
 
-## 本地开发
+## Local Development
 
 ```bash
-# 安装依赖（仅 wrangler）
+# Install dependencies (wrangler only)
 npm install
 
-# 启动本地服务器（任意静态服务均可）
+# Start a local static server
 npx serve public --listen 3456
 ```
 
-访问 `http://localhost:3456`
+Open `http://localhost:3456`
 
-动作详情页使用 hash 路由：
+Exercise detail pages use hash routing:
 ```
 http://localhost:3456/exercise.html#squat-bodyweight
 ```
 
 ---
 
-## 视频生成流程
+## Video Generation Pipeline
 
-exercises.json 中每个动作含 `_prompts.side` 和 `_prompts.front` 字段，驱动三步自动化流水线：
+Every exercise in `exercises.json` has `_prompts.side` and `_prompts.front` fields that drive a three-step automated pipeline:
 
-### Step 1：注入 Prompt（已完成）
+### Step 1: Inject Prompts (already done)
 
 ```bash
 node scripts/inject-prompts.js
 ```
 
-### Step 2：生成视频
+### Step 2: Generate Videos
 
-需要火山引擎 ARK 平台的 Seedance 2.0 API Key。
+Requires a Seedance 2.0 API key from the [VolcEngine ARK platform](https://ark.cn-beijing.volces.com).
 
 ```bash
 SEEDANCE_API_KEY=your_key node scripts/generate-videos.js
 ```
 
-输出：`scripts/video-results.json`（各动作的临时 CDN URL）
+Output: `scripts/video-results.json` — maps each exercise to temporary Seedance CDN URLs.
 
-每个视频生成约 2-5 分钟，60 个视频默认并发 3 个，总时长约 3 小时。支持断点续传（`START_INDEX=N`）。
+Each video takes ~2–5 minutes to generate. 60 videos at concurrency 3 = ~3 hours total. Supports resuming from a checkpoint via `START_INDEX=N`.
 
-### Step 3：上传到 R2 并回写路径
+### Step 3: Upload to R2 and Write Back Paths
 
-需要 Cloudflare R2 凭据。
+Requires Cloudflare R2 credentials.
 
 ```bash
 CF_ACCOUNT_ID=xxx \
@@ -122,11 +124,11 @@ R2_PUBLIC_URL=https://pub-xxxx.r2.dev \
 node scripts/upload-videos.js
 ```
 
-完成后自动将永久 URL 写回 `exercises.json` 的 `videos.side` / `videos.front` 字段。
+This downloads each video from Seedance, uploads it to R2, and automatically writes the permanent public URL back into `exercises.json` (`videos.side` / `videos.front`).
 
-### 手动放置视频（本地测试）
+### Manually Placing Videos (for local testing)
 
-直接将视频文件命名后放入对应目录：
+Name the file and drop it into the correct folder:
 
 ```
 public/videos/{exercise-id}/{exercise-id}-side.mp4
@@ -135,21 +137,21 @@ public/videos/{exercise-id}/{exercise-id}-front.mp4
 
 ---
 
-## 部署
+## Deployment
 
-### Cloudflare Pages（前端）
+### Cloudflare Pages (frontend)
 
 ```bash
 npm run deploy:pages
 ```
 
-或在 Cloudflare Dashboard 连接此 GitHub 仓库，设置：
-- 构建命令：（留空）
-- 发布目录：`public`
+Or connect this GitHub repo in the Cloudflare Dashboard with:
+- Build command: *(leave empty)*
+- Output directory: `public`
 
-### Cloudflare Workers（埋点）
+### Cloudflare Workers (analytics)
 
-修改 `wrangler.toml` 中的域名后：
+Update the domain in `wrangler.toml`, then:
 
 ```bash
 npm run deploy:worker
@@ -157,8 +159,8 @@ npm run deploy:worker
 
 ### Supabase
 
-1. 创建项目，在 SQL Editor 中执行 `supabase/schema.sql`
-2. 将 `public/js/auth.js` 中的占位符替换为真实凭据：
+1. Create a project and run `supabase/schema.sql` in the SQL Editor
+2. Replace the placeholder credentials in `public/js/auth.js`:
 
 ```js
 const SUPABASE_URL  = 'https://YOUR_PROJECT.supabase.co'
@@ -167,12 +169,12 @@ const SUPABASE_ANON = 'YOUR_ANON_KEY'
 
 ---
 
-## 视频风格规范
+## Video Style Guide
 
-所有视频统一风格，便于批量生成时保持一致：
+All videos follow a consistent style for a uniform look across the library:
 
-- **背景**：纯白 / 浅灰影棚
-- **演示方式**：慢动作无缝循环
-- **人物**：性别中性，深灰色运动服
-- **比例**：9:16 竖版
-- **画质**：4K
+- **Background**: Pure white / light grey studio
+- **Motion**: Slow-motion seamless loop
+- **Athlete**: Gender-neutral, dark charcoal athletic wear
+- **Aspect ratio**: 9:16 vertical
+- **Resolution**: 4K
